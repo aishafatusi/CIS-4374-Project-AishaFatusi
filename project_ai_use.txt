@@ -1,0 +1,266 @@
+homework1_ai_use
+
+Week 1
+Areas Where AI Was Used
+
+1. Competitor/Market Brainstorming
+AI was used to brainstorm examples of existing parking technology platforms and organize them by the main problem they solve.
+Prompt:
+What parking technology platforms currently exist? Give me examples of apps that help drivers find or reserve parking, real-time parking occupancy/sensor systems, and parking garage management software. Briefly explain what each platform does.
+
+This as well as some online searches helped identify examples such as SpotHero, ParkWhiz, ParkMobile, Google Maps/Waze, Cleverciti, Nwave, Metropolis, SKIDATA, TIBA, and Flowbird.
+
+What I kept:
+The general competitor categories.
+Relevant examples of existing parking platforms.
+The idea that most platforms focus primarily on one part of the parking experience.
+
+What I changed:
+The examples were organized into the three categories used in the final document.
+Descriptions were shortened and rewritten to fit the project's specific comparison.
+The final conclusions about LenuxParks' competitive opportunity were determined by me.
+
+
+2. Requirements Brainstorming
+AI was used as a brainstorming tool to identify possible functional and non-functional requirements for a parking platform.
+Prompt:
+What functional requirements would a mobile parking application and an administrative parking management dashboard need? Include features for drivers, parking operators, administrators, payments, availability, and reporting.
+This helped brainstorm requirements such as registration, real-time availability, interactive maps, reservations, digital payments, receipts, notifications, administration, analytics, and payment reconciliation.
+
+What I kept:
+Requirements that fit the project's stated vision and scope.
+Features that were relevant to either drivers or parking operators.
+
+What I changed:
+Requirements were selected and reorganized based on the actual LenuxParks project.
+Specific requirements and performance targets were reviewed by me, also taking into account information from lecture 2 about SRS and use cases
+
+
+3. Use Case Brainstorming
+
+AI was used to help brainstorm possible interactions between different users and the system.
+Prompt:
+Create a list of possible use cases for a parking platform that has a driver mobile app and an administrative dashboard for parking operators. Include actors, basic steps, preconditions, postconditions, user stories, and acceptance criteria.
+This helped identify possible use cases involving drivers, parking operators, system administrators, finance personnel, payment providers, and city transportation departments.
+
+What I kept:
+The general structure of the use cases.
+Relevant actors and interactions.
+The use of user stories and acceptance criteria to describe requirements.
+
+What I changed:
+I selected the use cases that were relevant to LenuxParks.
+Steps, user stories, and acceptance criteria were rewritten and adjusted to fit the project's specific functionality.
+The final 15 use cases were organized according to given project requirements and how professor did it in SRS lecture slides.
+
+
+Week 2
+AI was used as a reference and brainstorming tool while developing the Work Breakdown Structure (WBS) and project schedule in Microsoft Project. The purpose was to understand what a WBS for a software project would typically look like and how tasks should be organized into different levels.
+
+Questions asked:
+"What should a Work Breakdown Structure for a software development project look like?"
+"How should I organize a WBS into levels for a project with authentication, user setup, monitoring, dashboards, payments, notifications, reporting, testing, and deployment?"
+"How do parent tasks and subtasks work in Microsoft Project?"
+"How do predecessors work in Microsoft Project, and how should I determine which tasks need to come before others?"
+"What are some examples of predecessor relationships for a software development project?"
+
+
+What was kept:
+The general hierarchical structure of the WBS.
+The use of higher-level tasks with smaller tasks underneath them.
+The idea of using task dependencies/predecessors to establish the project sequence.
+General guidance on how the Gantt chart should reflect those dependencies.
+
+
+What was changed:
+The actual tasks and subtasks were determined based on the LenuxParks project.
+The task hierarchy and levels were adjusted to fit the project's scope.
+Predecessors were selected and entered based on the project's specific workflow and dependencies.
+Dates and the final schedule were entered and adjusted in Microsoft Project.
+The resulting Gantt chart was reviewed to make sure the schedule and dependencies displayed correctly.
+
+
+
+Week 3:
+
+Jira SetUp & Sprint Planning
+AI was used as a reference and learning tool while setting up and using Jira for the first time. The main purpose was to understand how Jira organizes project work and how different Jira components relate to each other.
+
+Questions asked:
+"How does Jira organize a software development project?"
+"How do I create and start a sprint in Jira?"
+"How should I organize software development tasks under epics in Jira?"
+"How do I move tasks from the backlog into a sprint?"
+"What is the relationship between an epic, a task, a backlog, and a sprint in Jira?"
+"How do I assign tasks to a sprint and make sure they are connected to the correct parent or epic?"
+
+What was kept:
+The general Jira hierarchy and organization of project work.
+The relationship between the backlog and sprints.
+The use of epics/parent items to group related tasks.
+The general process for creating, organizing, and assigning work to a sprint.
+
+What was changed:
+The actual Jira tasks and organization were based on the LenuxParks project.
+Tasks were grouped under the project's specific epics/parent items.
+The backlog and sprint contents were selected based on the project's planned work.
+Sprint assignments and task relationships were entered and adjusted directly in Jira.
+
+
+Week 4:
+
+Risk Register and Comms Plan
+AI was used as a brainstorming and reference tool to identify potential risks associated with the LenuxParks project and understand how to organize them in a risk register. It also helped clarify how probability, impact, risk scores, risk levels, risk ownership, and response strategies are used in risk management.
+AI was also used as a reference and brainstorming tool to understand how to develop a communication plan for a software development project.
+
+Questions asked:
+"What are common technical, schedule, financial, and personnel risks in a software development project?"
+"What are some potential risks for a parking platform that depends on third-party APIs and real-time occupancy data?"
+"How do I calculate a risk score using probability and impact on a 1–5 scale?"
+"How do I classify risks as low, medium, or high based on their scores?"
+"What should a communication plan for a software development project include?"
+"What meetings and communication channels are appropriate for a six-person project team?"
+"How can a project team calculate the number of possible communication channels using the formula N(N-1)/2?"
+
+What was kept:
+The general risk register structure, including risk ID, category, description, probability, impact, risk score, risk level, owner, response strategy, and status.
+Relevant categories of risks, including technical, schedule, financial, and people-related risks.
+The use of probability and impact scores to prioritize risks.
+The general structure of a communication plan, including team roles, meeting cadence, reporting methods, and project documentation.
+The distinction between daily status updates, periodic progress meetings, and monthly stakeholder meetings.
+
+What was changed:
+Risk scores and classifications were organized according to the project's scoring method.
+Owners and response strategies were assigned based on the nature of each risk.
+Communication practices were tailored to the six-member LenuxParks team.
+Meeting frequencies and reporting methods were selected to fit the project's workflow.
+
+
+Week 5:
+
+Resource Planning, Budgeting, Responsibilities Assignment
+AI was used as a reference and brainstorming tool to help understand how to develop the resource, cost, budget, cash flow, and responsibility-planning portions of the project. It was especially useful for understanding how team roles and skill levels connect to the work breakdown structure, how labor costs can be calculated from estimated hours and hourly rates, how a project budget can be organized into categories, and how a RACI matrix assigns responsibilities across project roles.
+
+Questions asked:
+"How should roles and skill levels be assigned to tasks in a software development project?"
+"How do I calculate labor costs using estimated hours and hourly rates?"
+"How would I build a bottom-up project budget from estimated labor and other project costs?"
+"How should a project budget be organized into labor, infrastructure, third-party services, hardware, software/tools, and other costs?"
+"How do I make sure each deliverable has an accountable role in a RACI matrix?"
+
+What was kept:
+The general structure of a project resource plan, including roles, skill levels, allocation, estimated hours, hourly rates, and labor costs.
+The relationship between the work breakdown structure and the resources assigned to the work.
+The bottom-up approach for building the project cost plan.
+
+What was changed:
+Labor costs were calculated using the project's specific resource assumptions.
+The monthly cash flow was organized around when project expenses were expected to occur.
+The RACI assignments were tailored to the specific LenuxParks deliverables and team roles.
+
+
+
+Week 6:
+
+Tools & Technology in Project Management
+AI was used as a reference tool to better understand how different project management tools support the planning, tracking, and organization of a software development project. This included understanding the purpose of tools such as Microsoft Project, Jira, and GitHub, and how they can be used together throughout a project.
+
+Questions asked:
+"What are some commonly used tools in software project management and what is each one used for?"
+"What is the difference between Microsoft Project and Jira?"
+"How can Jira be used to track sprint progress and project tasks?"
+"How can Microsoft Project be used to monitor a project's overall timeline and dependencies?"
+"What is the purpose of using GitHub to store and manage project documentation?"
+"How do project management tools work together throughout the software development lifecycle?"
+
+What was kept:
+The general understanding of how different tools support scheduling, task management, collaboration, and documentation.
+The use of Jira for sprint and backlog tracking.
+The use of Microsoft Project for scheduling and Gantt chart management.
+The importance of keeping project files and documentation organized.
+
+What was changed:
+The tools were used based on the specific needs of the LenuxParks project.
+Jira, Microsoft Project, and GitHub were assigned different purposes within the project workflow.
+The final project information and documentation were organized according to the actual project deliverables.
+
+
+Week 7:
+
+Stakeholder Analysis and Team Charter
+AI was used as a brainstorming and reference tool to understand how to identify project stakeholders, evaluate their influence and interest, and determine how they should be managed throughout the project. It was also used to understand what information belongs in a team charter and how to organize team expectations, responsibilities, goals, and communication practices.
+
+Questions asked:
+"What should a stakeholder analysis for a software development project include?"
+"How does a power-interest grid work, and how do I determine where stakeholders should be placed?"
+"What is the difference between Manage Closely, Keep Satisfied, Keep Informed, and Monitor?"
+"Who would be considered internal and external stakeholders for a parking management platform?"
+"What should be included in a project team charter?"
+"How should team roles, responsibilities, goals, success metrics, values, and working agreements be organized in a team charter?"
+
+What was kept:
+The general structure of a power-interest stakeholder grid.
+The four stakeholder management categories and how they determine communication and involvement.
+The general team charter structure, including mission, scope, goals, roles, strengths, success metrics, values, norms, and communication tools.
+
+What was changed:
+Stakeholders were selected based on their actual relationship with the LenuxParks project.
+Stakeholders were categorized according to their expected influence and interest.
+The team charter was tailored to the six-person LenuxParks team.
+Team roles, responsibilities, goals, and success metrics were adjusted to reflect the project's actual scope and expectations.
+
+
+
+Week 8:
+
+Project Charter, Monitoring and Project Closure
+AI was used as a reference and organizational tool to understand how a project charter and project closure report should be structured. It also helped clarify how to document project progress, compare planned results with actual results, identify shortfalls, and summarize lessons learned at the end of a project.
+
+Questions asked:
+"What information should be included in a project charter?"
+"How is a project charter different from a project plan?"
+"What should a project closure report include?"
+"How should planned and actual project schedules and budgets be compared?"
+"What are some examples of project achievements and shortfalls that should be documented at closure?"
+"How do I organize lessons learned and recommendations for future projects?"
+"What activities should be completed before officially closing a software development project?"
+
+What was kept:
+The general structure of a project charter, including the business need, scope, deliverables, risks, assumptions, budget, milestones, team, and approvals.
+The use of planned versus actual comparisons to evaluate project performance.
+The importance of documenting achievements, shortfalls, lessons learned, and recommendations.
+The general closure activities, including final delivery, sponsor approval, budget reconciliation, and document archiving.
+
+What was changed:
+The project charter was tailored to the LenuxParks project and its specific objectives.
+Project milestones, budget figures, risks, and assumptions were based on the project's existing planning documents.
+The closure report was organized around the actual project results, including completed deliverables, schedule performance, budget performance, and issues encountered.
+Lessons learned and recommendations were selected based on the project's specific challenges and outcomes.
+
+
+Week 9, 10, & 11:
+
+Post-Implementation, Maintenance and Scaling
+AI was used as a brainstorming and reference tool to understand what happens after a software project has been completed and how a system can be maintained and expanded beyond its initial release. It helped identify typical maintenance responsibilities, support requirements, and possible approaches for scaling a software platform to additional users and locations.
+
+Questions asked:
+"What should a post-implementation maintenance plan for a software platform include?"
+"What types of ongoing maintenance are needed after a software application is released?"
+"How should a small team be allocated for ongoing maintenance and support?"
+"What factors should be considered when scaling a software platform to additional locations?"
+"How can a software project be expanded in phases instead of launching everything at once?"
+"What costs and resources should be considered when planning future system expansion?"
+
+What was kept:
+The distinction between ongoing maintenance and future system expansion.
+The importance of bug fixes, security patches, monitoring, and third-party API maintenance.
+The idea of expanding a software platform in phases.
+The use of resource allocation, estimated durations, and costs when planning future improvements.
+
+What was changed:
+The maintenance responsibilities were tailored to the LenuxParks platform and its existing integrations.
+Team allocations and estimated costs were based on the hourly rates established in the Roles and Resources section.
+The scaling proposal was organized into three phases: adding more facilities, expanding into new cities, and developing a browser version of the driver application.
+The risks associated with expansion were connected to the existing Risk Register.
+
+
