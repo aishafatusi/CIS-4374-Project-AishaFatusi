@@ -160,14 +160,107 @@ The RACI assignments were tailored to the specific LenuxParks deliverables and t
 
 
 
+Week 6:
+
+Tools & Technology in Project Management
+AI was used as a reference tool to better understand how different project management tools support the planning, tracking, and organization of a software development project. This included understanding the purpose of tools such as Microsoft Project, Jira, and GitHub, and how they can be used together throughout a project.
+
+Questions asked:
+"What are some commonly used tools in software project management and what is each one used for?"
+"What is the difference between Microsoft Project and Jira?"
+"How can Jira be used to track sprint progress and project tasks?"
+"How can Microsoft Project be used to monitor a project's overall timeline and dependencies?"
+"What is the purpose of using GitHub to store and manage project documentation?"
+"How do project management tools work together throughout the software development lifecycle?"
+
+What was kept:
+The general understanding of how different tools support scheduling, task management, collaboration, and documentation.
+The use of Jira for sprint and backlog tracking.
+The use of Microsoft Project for scheduling and Gantt chart management.
+The importance of keeping project files and documentation organized.
+
+What was changed:
+The tools were used based on the specific needs of the LenuxParks project.
+Jira, Microsoft Project, and GitHub were assigned different purposes within the project workflow.
+The final project information and documentation were organized according to the actual project deliverables.
+
+
+Week 7:
+
+Stakeholder Analysis and Team Charter
+AI was used as a brainstorming and reference tool to understand how to identify project stakeholders, evaluate their influence and interest, and determine how they should be managed throughout the project. It was also used to understand what information belongs in a team charter and how to organize team expectations, responsibilities, goals, and communication practices.
+
+Questions asked:
+"What should a stakeholder analysis for a software development project include?"
+"How does a power-interest grid work, and how do I determine where stakeholders should be placed?"
+"What is the difference between Manage Closely, Keep Satisfied, Keep Informed, and Monitor?"
+"Who would be considered internal and external stakeholders for a parking management platform?"
+"What should be included in a project team charter?"
+"How should team roles, responsibilities, goals, success metrics, values, and working agreements be organized in a team charter?"
+
+What was kept:
+The general structure of a power-interest stakeholder grid.
+The four stakeholder management categories and how they determine communication and involvement.
+The general team charter structure, including mission, scope, goals, roles, strengths, success metrics, values, norms, and communication tools.
+
+What was changed:
+Stakeholders were selected based on their actual relationship with the LenuxParks project.
+Stakeholders were categorized according to their expected influence and interest.
+The team charter was tailored to the six-person LenuxParks team.
+Team roles, responsibilities, goals, and success metrics were adjusted to reflect the project's actual scope and expectations.
 
 
 
+Week 8:
+
+Project Charter, Monitoring and Project Closure
+AI was used as a reference and organizational tool to understand how a project charter and project closure report should be structured. It also helped clarify how to document project progress, compare planned results with actual results, identify shortfalls, and summarize lessons learned at the end of a project.
+
+Questions asked:
+"What information should be included in a project charter?"
+"How is a project charter different from a project plan?"
+"What should a project closure report include?"
+"How should planned and actual project schedules and budgets be compared?"
+"What are some examples of project achievements and shortfalls that should be documented at closure?"
+"How do I organize lessons learned and recommendations for future projects?"
+"What activities should be completed before officially closing a software development project?"
+
+What was kept:
+The general structure of a project charter, including the business need, scope, deliverables, risks, assumptions, budget, milestones, team, and approvals.
+The use of planned versus actual comparisons to evaluate project performance.
+The importance of documenting achievements, shortfalls, lessons learned, and recommendations.
+The general closure activities, including final delivery, sponsor approval, budget reconciliation, and document archiving.
+
+What was changed:
+The project charter was tailored to the LenuxParks project and its specific objectives.
+Project milestones, budget figures, risks, and assumptions were based on the project's existing planning documents.
+The closure report was organized around the actual project results, including completed deliverables, schedule performance, budget performance, and issues encountered.
+Lessons learned and recommendations were selected based on the project's specific challenges and outcomes.
 
 
+Week 9, 10, & 11:
 
+Post-Implementation, Maintenance and Scaling
+AI was used as a brainstorming and reference tool to understand what happens after a software project has been completed and how a system can be maintained and expanded beyond its initial release. It helped identify typical maintenance responsibilities, support requirements, and possible approaches for scaling a software platform to additional users and locations.
 
+Questions asked:
+"What should a post-implementation maintenance plan for a software platform include?"
+"What types of ongoing maintenance are needed after a software application is released?"
+"How should a small team be allocated for ongoing maintenance and support?"
+"What factors should be considered when scaling a software platform to additional locations?"
+"How can a software project be expanded in phases instead of launching everything at once?"
+"What costs and resources should be considered when planning future system expansion?"
 
+What was kept:
+The distinction between ongoing maintenance and future system expansion.
+The importance of bug fixes, security patches, monitoring, and third-party API maintenance.
+The idea of expanding a software platform in phases.
+The use of resource allocation, estimated durations, and costs when planning future improvements.
 
+What was changed:
+The maintenance responsibilities were tailored to the LenuxParks platform and its existing integrations.
+Team allocations and estimated costs were based on the hourly rates established in the Roles and Resources section.
+The scaling proposal was organized into three phases: adding more facilities, expanding into new cities, and developing a browser version of the driver application.
+The risks associated with expansion were connected to the existing Risk Register.
 
 
